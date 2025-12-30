@@ -101,13 +101,3 @@ This project is provided as a **pre-configured Visual Studio solution**.
 No manual compilation, linking, or library configuration is required.
 
 ---
-
-## Project Structure
-
-UnderwaterResearchExplorer/
-│
-├── OpenGL3DTemplate.sln
-├── Underwater Research Explorer.cpp
-└── README.md
-
----
